@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Explore Books - Between the Pages</title>
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+    <link rel="icon" type="image/png" href="favicon.jpg">
+    <style>
+        body {
+            background-color: aliceblue;
+            font-family: Arial, sans-serif;
+        }
+
+        .navbar {
+            background-color: lightblue;
+        }
+
+        h1 {
+            color: steelblue;
+        }
+
+        .genre-card {
+            background-color: white;
+            border: none;
+            transition: 0.3s;
+        }
+
+        .genre-card:hover {
+            transform: translateY(-6px);
+        }
+
+        .genre-card img {
+            width: 100%;
+            height: autp;
+            object-fit: cover;
+        }
+
+        .crime-heading {
+            color: indianred;
+        }
+
+        .thriller-heading {
+            color: orangered;
+        }
+
+        .motivation-heading {
+            color: seagreen;
+        }
+
+        .fantasy-heading {
+            color: steelblue;
+        }
+
+        footer {
+            color: steelblue;
+        }
+    </style>
+</head>
+
+<body>
+
+  
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="home.html">
+                Between the Pages
+            </a>
+
+            <div class="navbar-nav ms-auto">
+                <a class="nav-link" href="home.html">Home</a>
+                <a class="nav-link active" href="books.html">Explore Books</a>
+                <a class="nav-link" href="about.html">About</a>
+                <a class="nav-link" href="contact.html">Contact</a>
+            </div>
+
+        </div>
+    </nav>
+
+    <div class="container text-center my-5">
+
+        <h1 class="fw-bold">
+            Explore Our Book Genres
+        </h1>
+
+        <p class="text-muted mt-3">
+            Choose your favourite genre and discover some interesting books.
+        </p>
+
+    </div>
+
+
+    <div class="container mb-5">
+
+        <div class="row g-4">
+
+         
+            <div class="col-md-6">
+
+                <div class="card genre-card shadow-sm h-100">
+
+                    <img src="crime.png"
+                         class="card-img-top"
+                         alt="Crime and mystery books">
+
+                    <div class="card-body text-center">
+
+                        <h4 class="crime-heading">
+                            Crime & Mystery
+                        </h4>
+
+                        <p class="text-muted">
+                            Explore mysterious cases, hidden clues
+                            and unexpected secrets.
+                        </p>
+
+                        <a href="crime.html" class="btn btn-outline-danger">
+                            Explore Genre
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+
+                <div class="card genre-card shadow-sm h-100">
+
+                    <img src="thriller.png"
+                         class="card-img-top"
+                         alt="Thriller and suspense books">
+
+                    <div class="card-body text-center">
+
+                        <h4 class="thriller-heading">
+                            Thriller & Suspense
+                        </h4>
+
+                        <p class="text-muted">
+                            Discover exciting stories filled with
+                            suspense and surprising twists.
+                        </p>
+
+                        <a href="thriller.html" class="btn btn-outline-warning">
+                            Explore Genre
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+        
+            <div class="col-md-6">
+
+                <div class="card genre-card shadow-sm h-100">
+
+                    <img src="motivation.png"
+                         class="card-img-top"
+                         alt="Motivational books">
+
+                    <div class="card-body text-center">
+
+                        <h4 class="motivation-heading">
+                            Motivational & Self-Help
+                        </h4>
+
+                        <p class="text-muted">
+                            Find books about personal growth,
+                            learning and positive thinking.
+                        </p>
+
+                        <a href="motivation.html" class="btn btn-outline-success">
+                            Explore Genre
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+
+                <div class="card genre-card shadow-sm h-100">
+
+                    <img src="fantasy.png"
+                         class="card-img-top"
+                         alt="Fantasy and adventure books">
+
+                    <div class="card-body text-center">
+
+                        <h4 class="fantasy-heading">
+                            Fantasy & Adventure
+                        </h4>
+
+                        <p class="text-muted">
+                            Enter magical worlds and discover
+                            unforgettable adventures.
+                        </p>
+
+                        <a href="fantasy.html" class="btn btn-outline-primary">
+                            Explore Genre
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer class="text-center py-3">
+        © 2026 Between the Pages | All Rights Reserved
+    </footer>
+
+</body>
+</html>

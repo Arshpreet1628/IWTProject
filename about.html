@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About - Between the Pages</title>
+
+    
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="icon" type="image/png" href="favicon.jpg">
+
+    <style>
+        body {
+            background-color: aliceblue;
+            font-family: Arial, sans-serif;
+        }
+
+        .navbar {
+            background-color: lightblue;
+        }
+
+        h1, h2 {
+            color: steelblue;
+        }
+
+        .about-box {
+            background-color: white;
+            border-radius: 10px;
+            animation: fadeIn 1s ease;
+        }
+
+        .about-image {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .info-card {
+            background-color: white;
+            border: none;
+            transition: 0.3s;
+        }
+
+        .info-card:hover {
+            transform: translateY(-5px);
+        }
+
+        footer {
+            color: steelblue;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="home.html">
+                Between the Pages
+            </a>
+
+            <div class="navbar-nav ms-auto">
+                <a class="nav-link" href="home.html">Home</a>
+                <a class="nav-link" href="books.html">Explore Books</a>
+                <a class="nav-link active" href="about.html">About</a>
+                <a class="nav-link" href="contact.html">Contact</a>
+            </div>
+
+        </div>
+    </nav>
+
+  
+    <div class="container my-5">
+
+        <div class="about-box shadow-sm p-4">
+
+            <h1 class="text-center mb-4">
+                About Us
+            </h1>
+
+           
+            <img src="book.jpg"
+                 alt="Library with books"
+                 class="about-image mb-4">
+
+            <h2 class="text-center mb-3">
+                Welcome to Between the Pages
+            </h2>
+
+            <p class="text-center text-muted">
+                Between the Pages is a book recommendation website
+                created for people who enjoy reading and discovering
+                new books.
+            </p>
+
+            <p class="text-center text-muted">
+                Our website brings together different genres such as
+                Crime & Mystery, Thriller & Suspense, Motivational
+                & Self-Help and Fantasy & Adventure.
+            </p>
+
+            <p class="text-center text-muted mb-0">
+                Our aim is to make book discovery simple and enjoyable
+                by helping readers find interesting books according
+                to their interests.
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="container mb-5">
+
+        <h2 class="text-center mb-4">
+            What We Offer
+        </h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card info-card shadow-sm h-100">
+                    <div class="card-body text-center">
+                        <h5>Book Discovery</h5>
+                        <p class="text-muted">
+                            Discover interesting books from different
+                            categories.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card info-card shadow-sm h-100">
+                    <div class="card-body text-center">
+                        <h5>Different Genres</h5>
+                        <p class="text-muted">
+                            Explore mystery, thriller, motivation
+                            and fantasy books.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card info-card shadow-sm h-100">
+                    <div class="card-body text-center">
+                        <h5>Reading Inspiration</h5>
+                        <p class="text-muted">
+                            Find new stories and get inspired
+                            through reading.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <footer class="text-center py-3">
+        © 2026 Between the Pages | All Rights Reserved
+    </footer>
+
+</body>
+</html>
